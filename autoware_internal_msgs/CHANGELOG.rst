@@ -2,6 +2,16 @@
 Changelog for package autoware_internal_msgs
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+1.17.0 (2026-12-10)
+-------------------
+* feat(autoware_internal_control_msgs): add new internal msgs pkg and hazard alert messages (`#98 <https://github.com/autowarefoundation/autoware_internal_msgs/issues/98>`_)
+  * feat: add HazardAlert and HazardSector messages
+  * fix: set temporal maintainer
+  * feat: define sector geometry and hazard sources in HazardAlert messages
+  * docs: describe risk levels, sources and sector angles in HazardSector messages
+  ---------
+* Contributors: Sugar-98
+
 1.16.0 (2026-09-03)
 -------------------
 

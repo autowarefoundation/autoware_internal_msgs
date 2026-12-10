@@ -2,6 +2,9 @@
 Changelog for package autoware_internal_perception_msgs
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+1.17.0 (2026-12-10)
+-------------------
+
 1.16.0 (2026-09-03)
 -------------------
 * feat(autoware_internal_perception_msgs): deprecate SegmentationMask.msg (`#93 <https://github.com/autowarefoundation/autoware_internal_msgs/issues/93>`_)
